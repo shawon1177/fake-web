@@ -1,4 +1,4 @@
-source 'https://rubygems.org'
+source "https://rubygems.org"
 
 group :jekyll_plugins do
   gem 'jekyll'
@@ -6,8 +6,7 @@ group :jekyll_plugins do
   gem 'jekyll-sitemap'
   gem 'jekyll-redirect-from'
   gem 'jemoji'
+  gem 'jekyll-gist'
+  gem 'jekyll-paginate'   # 👈 ADD THIS
   gem 'webrick', '~> 1.8'
 end
-
-gem 'github-pages'
-gem 'connection_pool', '2.5.0'
